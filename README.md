@@ -1,5 +1,7 @@
 # Storage Viewer
 
+![Storage Viewer dashboard](assets/screenshot.png)
+
 A small desktop app to see how much space your drives use and find the folders and files taking up the most room. Built with Rust and egui.
 
 No files are ever deleted automatically. Storage Viewer only shows sizes, so you decide what to clean up in File Explorer.

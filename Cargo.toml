@@ -1,0 +1,15 @@
+[package]
+name = "storage-viewer"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+eframe = "0.37"
+rayon = "1"
+sysinfo = { version = "0.39", default-features = false, features = ["disk"] }
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true
+panic = "abort"

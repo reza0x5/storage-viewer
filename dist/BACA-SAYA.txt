@@ -1,0 +1,28 @@
+Storage Viewer 0.1.0
+====================
+
+Aplikasi portable untuk melihat pemakaian penyimpanan (SSD/HDD) dan
+menemukan folder/file terbesar yang memakan ruang.
+
+Cara pakai:
+1. Double-click StorageViewer.exe.
+2. Jika muncul peringatan "Windows protected your PC" (SmartScreen):
+   klik "More info" lalu "Run anyway". Ini normal karena file belum
+   ditandatangani secara digital.
+3. Tunggu pemindaian selesai.
+   - Klik folder untuk masuk lebih dalam.
+   - Klik file untuk membukanya di Explorer.
+   - Tombol "Kembali" dan breadcrumb untuk naik folder.
+4. Aplikasi ini hanya menampilkan ukuran. Tidak ada file yang dihapus
+   otomatis.
+
+Kebutuhan:
+- Windows 10/11 64-bit.
+- Tidak perlu instalasi, tidak perlu admin, tidak perlu internet.
+
+Catatan:
+- Folder yang tidak punya izin akses akan dilewati.
+- Tautan/junction dan placeholder OneDrive dilewati agar tidak dihitung
+  dua kali.
+- Ukuran bisa sedikit berbeda dari Properties Windows karena hardlink
+  dan file sistem.
